@@ -34,7 +34,8 @@ PRODUCT_PACKAGES += \
     CatShare \
     Kotj \
     uwuPrism \
-    ThemePicker
+    ThemePicker \
+    uwuTWSSpace
 
 # Lineage interfaces
 PRODUCT_PACKAGES += \
