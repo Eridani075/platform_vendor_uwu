@@ -248,6 +248,7 @@ PRODUCT_PACKAGE_OVERLAYS += \
     vendor/uwu/overlay/no-rro
 
 PRODUCT_PACKAGES += \
+    LineageBlackTheme \
     NetworkStackOverlay \
     PermissionControllerOverlay
 
